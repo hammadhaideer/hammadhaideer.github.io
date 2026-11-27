@@ -1,0 +1,168 @@
+{
+  "name": "Hammad Ali Haider",
+  "role": "MSc Researcher in Computer Science",
+  "institution": "Xinjiang University",
+  "school": "School of Computer Science and Technology",
+  "location": "Ürümqi, Xinjiang, China",
+  "email": "hammadhaideerr@stu.xju.edu.cn",
+  "url": "https://hammadhaideer.github.io/",
+  "intro": "I study how machine learning systems detect anomalies and remain reliable when their operating conditions change. My current work spans visual and time-series anomaly detection, foundation-model adaptation and reproducible experimental evaluation.",
+  "links": {
+    "GitHub": "https://github.com/hammadhaideer",
+    "ORCID": "https://orcid.org/0009-0006-5678-9954",
+    "LinkedIn": "https://www.linkedin.com/in/hammad-ali-haider/",
+    "Medium": "https://medium.com/@hammadhaideerr"
+  },
+  "education": [
+    {
+      "degree": "MSc, Computer Science and Technology",
+      "institution": "Xinjiang University",
+      "dates": "September 2025 – July 2028 (expected)",
+      "detail": "GPA: 3.59/4.00 · Average: 84.2/100. Xinjiang Local Government Scholarship, awarded September 2025."
+    },
+    {
+      "degree": "BS, Computer Science",
+      "institution": "COMSATS University Islamabad, Pakistan",
+      "dates": "September 2021 – July 2025",
+      "detail": "Final-year project: ScriptScout, an AI pre-production assistant for video creators. Project grade: 4.00/4.00."
+    }
+  ],
+  "experience": [
+    {
+      "role": "NLP Engineer Fellow",
+      "organization": "Bytewise Limited",
+      "dates": "June – August 2024"
+    }
+  ],
+  "research": [
+    {
+      "id": "vision",
+      "title": "Visual anomaly detection & robust perception",
+      "text": "Identifying unusual images and localizing anomalous regions with vision-language models. I study zero-shot evaluation and how benchmark protocols affect conclusions.",
+      "projects": [
+        "winclip-reproduced",
+        "anomalyclip-reproduced",
+        "april-gan-reproduced",
+        "af-clip-reproduced"
+      ]
+    },
+    {
+      "id": "time-series",
+      "title": "Streaming & time-series anomaly detection",
+      "text": "Evaluating anomaly scores when observations arrive over time, with explicit attention to causal evidence, score availability and attribution.",
+      "projects": [
+        "BLAST-TSAD"
+      ]
+    },
+    {
+      "id": "adaptation",
+      "title": "Reliable foundation-model adaptation",
+      "text": "Studying how pretrained representations adapt to changing data, including test-time adaptation and careful evaluation under distribution shift.",
+      "projects": []
+    },
+    {
+      "id": "multimodal",
+      "title": "Multimodal machine learning",
+      "text": "Ongoing work on audiovisual and textual representations, statistical evaluation and reproducible experimental methods, in collaboration with Ping Hu.",
+      "projects": []
+    },
+    {
+      "id": "retrieval",
+      "title": "Low-resource multilingual retrieval",
+      "text": "Research interests in information retrieval for Roman Urdu and Punjabi cross-script settings, with attention to language coverage and evidence quality.",
+      "projects": []
+    }
+  ],
+  "developing": "I am developing interests in autonomous aerial robotics, reliable onboard perception, sensor and flight telemetry anomaly detection, embedded AI, robot learning and simulation-to-real adaptation. I am seeking opportunities to learn practical UAV engineering, flight control, robotics programming, electronics and physical experimentation.",
+  "publications": [],
+  "service": [],
+  "news": [],
+  "writing": [
+    {
+      "title": "Flan T5: A New Era in Instruction Tuning",
+      "date": "22 August 2024",
+      "url": "https://medium.com/@hammadhaideerr/flan-t5-a-new-era-in-instruction-tuning-8e68f5d72b8e",
+      "text": "An introductory article on instruction tuning and Flan-T5."
+    }
+  ],
+  "cv": {
+    "approved": false,
+    "path": null
+  },
+  "projects": [
+    {
+      "id": "BLAST-TSAD",
+      "title": "BLAST-TSAD",
+      "type": "Research software · Time series",
+      "problem": "How should a streaming anomaly score distinguish the time it describes from the time its evidence becomes available?",
+      "contribution": "Public implementation and evaluation tooling for bounded-latency attribution of streaming anomaly scores.",
+      "methods": "Python; causal scoring; timestamp attribution; reproducible evaluation.",
+      "evidence": "The repository provides protocol documentation, result ledgers and verification scripts. Consult the public artifact for scope and limitations.",
+      "benchmarks": "Public time-series benchmark configuration is documented in the repository."
+    },
+    {
+      "id": "winclip-reproduced",
+      "title": "WinCLIP reproduction",
+      "type": "Independent reproduction · Vision",
+      "problem": "How do CLIP-based zero- and few-shot anomaly classification and segmentation behave under a documented evaluation setup?",
+      "contribution": "Independent reproduction workspace, evaluation runners and reference comparison summaries for WinCLIP.",
+      "methods": "Python; PyTorch; CLIP; MVTec AD; VisA.",
+      "evidence": "Reference summaries and diagnostic runners are available. Raw reference logs are not all included; summary values are not independently rerun results.",
+      "benchmarks": "MVTec AD and VisA; acquire data under the original dataset terms."
+    },
+    {
+      "id": "anomalyclip-reproduced",
+      "title": "AnomalyCLIP reproduction",
+      "type": "Independent reproduction · Vision",
+      "problem": "How can object-agnostic prompt learning for zero-shot anomaly detection be evaluated reproducibly?",
+      "contribution": "Independent evaluation workspace with diagnostic logs, aggregation and verification tooling.",
+      "methods": "Python; PyTorch; vision-language models; image and pixel evaluation.",
+      "evidence": "Public logs and a verifier support the documented reproduction record. See repository documentation for the exact protocol.",
+      "benchmarks": "MVTec AD and VisA."
+    },
+    {
+      "id": "april-gan-reproduced",
+      "title": "APRIL-GAN reproduction",
+      "type": "Independent reproduction · Vision",
+      "problem": "How can a zero-shot visual anomaly baseline be evaluated with traceable artifacts?",
+      "contribution": "Independent reproduction workspace, evaluation scripts and public result documentation.",
+      "methods": "Python; PyTorch; zero-shot visual anomaly detection.",
+      "evidence": "Public outputs and integrity checks are documented in the repository; no new benchmark claim is made here.",
+      "benchmarks": "MVTec AD and VisA."
+    },
+    {
+      "id": "af-clip-reproduced",
+      "title": "AF-CLIP reproduction",
+      "type": "Independent reproduction · Vision",
+      "problem": "How can an industrial anomaly-detection baseline be evaluated and its evidence preserved?",
+      "contribution": "Independent reproduction and benchmarking workspace for AF-CLIP.",
+      "methods": "Python; PyTorch; CLIP; industrial anomaly benchmarks.",
+      "evidence": "The public tree contains result summaries but lacks the raw logs needed to independently verify all reported runs.",
+      "benchmarks": "See the repository for supported datasets and evaluation scope."
+    },
+    {
+      "id": "ai-booking-agent",
+      "title": "AI booking & support agent",
+      "type": "Applied AI · Workflow automation",
+      "problem": "How can a chat workflow collect booking requests and answer common service questions?",
+      "contribution": "An n8n workflow integrating language-model assistance and Supabase records.",
+      "methods": "n8n; language-model tools; Supabase.",
+      "evidence": "An application workflow, not a research benchmark. Availability checking, calendar synchronization and reminders require further implementation.",
+      "benchmarks": "No research benchmark claimed."
+    }
+  ],
+  "affiliations": [
+    {
+      "relationship": "MSc supervisor",
+      "name": "Panpan Zheng",
+      "description": "My official MSc supervisor at Xinjiang University. Our work concerns anomaly detection, adaptation and reproducible machine learning evaluation.",
+      "url": "https://it.xju.edu.cn/info/1156/3271.htm"
+    },
+    {
+      "relationship": "Research collaborator",
+      "name": "Ping Hu",
+      "description": "I collaborate with Ping Hu at Xinjiang University on audiovisual and textual representations, multimodal learning and statistical evaluation.",
+      "url": "https://it.xju.edu.cn/info/1146/2524.htm"
+    }
+  ]
+}
