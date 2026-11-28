@@ -152,8 +152,8 @@
       "title": "AI booking & support agent",
       "type": "Applied AI · Workflow automation",
       "problem": "How can a chat workflow collect booking requests and answer common service questions?",
-      "contribution": "An n8n workflow integrating language-model assistance and Supabase records.",
-      "methods": "n8n; language-model tools; Supabase.",
+      "contribution": "An n8n workflow using Google Gemini and n8n Data Tables to record leads and appointment requests.",
+      "methods": "n8n; Google Gemini; n8n Data Tables.",
       "evidence": "An application workflow, not a research benchmark. Availability checking, calendar synchronization and reminders require further implementation.",
       "benchmarks": "No research benchmark claimed."
     }
