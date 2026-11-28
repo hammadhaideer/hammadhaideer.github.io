@@ -20,7 +20,14 @@ def affiliations():
     return '<div class="two-col">' + ''.join(f'<section><p class="eyebrow">{e(x["relationship"])}</p><h3>{e(x["name"])}</h3><p>{e(x["description"])}</p>{link(x["url"],"Official faculty profile")}</section>' for x in D['affiliations']) + '</div>'
 
 def experience():
-    return ''.join(f'<h3>{e(x["role"])} · {e(x["organization"])}</h3><p>{e(x["dates"])}</p>' for x in D['experience'])
+    return ''.join(f'<h3>{e(x["role"])} · {e(x["organization"])}</h3><p>{e(x["dates"])}</p>' + (f'<p class="muted">{e(x["detail"])}</p>' if x.get("detail") else '') for x in D['experience'])
+
+def skills():
+    return '<section><h2>Technical skills</h2><dl>' + ''.join(f'<dt>{e(x["label"])}</dt><dd>{e(x["text"])}</dd>' for x in D['skills']) + '</dl></section>'
+
+def selected_project():
+    x = D['selected_project']
+    return f'<section><h2>Selected project</h2><h3>{e(x["title"])}</h3><p>{e(x["text"])}</p></section>'
 
 def project(x, full=False):
     url = 'https://github.com/hammadhaideer/' + x['id']
@@ -49,7 +56,7 @@ def cv():
         pdf=f'<p><a class="button" href="{e(x["path"])}" download>Download academic CV (PDF)</a></p>'
     else:
         pdf='<p class="note">An updated PDF CV is being prepared. The academic record below is available in HTML; please email me to request a CV.</p>'
-    return pdf + '<section><h2>Education</h2>'+education()+'</section><section><h2>Research affiliation</h2>'+affiliations()+'</section><section><h2>Experience</h2>'+experience()+'</section><section><h2>Research areas</h2><p>Computer vision; visual and time-series anomaly detection; test-time adaptation; reliable foundation-model adaptation; multimodal learning; reproducible evaluation; low-resource multilingual retrieval.</p></section>'
+    return pdf + '<section><h2>Education</h2>'+education()+'</section><section><h2>Research affiliation</h2>'+affiliations()+'</section><section><h2>Experience</h2>'+experience()+'</section><section><h2>Research areas</h2><p>Computer vision; visual and time-series anomaly detection; test-time adaptation; reliable foundation-model adaptation; multimodal learning; reproducible evaluation; low-resource multilingual retrieval.</p></section>' + selected_project() + skills()
 
 pages={
 'index.html':('Reliable machine learning & computer vision', f'''<section class="hero"><div class="hero-copy"><p class="eyebrow">{e(D['role'])} · Xinjiang University</p><h1>{e(D["name"])}</h1><p class="hero-field">Reliable machine learning<br>and computer vision</p><p class="intro">{e(D['intro'])}</p><p class="muted">I am also developing research interests in autonomous aerial robotics and reliable onboard perception.</p><div class="actions">{link('mailto:'+D['email'],'Email me','button')}{link('cv.html','Academic CV','button secondary')}</div>{profiles()}</div><figure class="portrait"><img src="assets/portrait.webp" width="640" height="800" alt="Hammad Ali Haider" fetchpriority="high"><figcaption>School of Computer Science and Technology<br>Xinjiang University · Ürümqi, China</figcaption></figure></section><section class="section-heading"><p class="eyebrow">Research focus</p><h2>Reliable decisions when conditions change</h2><p>Anomaly detection connects my work across images, streaming observations and pretrained models.</p></section><div class="focus-grid">{''.join(f'<section><h3>{link("research.html#"+x["id"],x["title"])}</h3><p>{e(x["text"])}</p></section>' for x in D['research'][:3])}</div><section class="selected"><div class="section-title"><div><p class="eyebrow">Public software</p><h2>Selected research projects</h2></div>{link('projects.html','All projects')}</div><div class="project-grid">{''.join(project(x) for x in D['projects'][:3])}</div></section><aside class="opportunity"><h2>Research opportunities</h2><p>I welcome discussions about research internships and future PhD opportunities in reliable machine learning, computer vision and related areas. I am also seeking practical training in aerial robotics.</p>{link('mailto:'+D['email'],D['email'])}</aside>'''),

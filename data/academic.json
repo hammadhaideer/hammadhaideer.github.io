@@ -29,9 +29,16 @@
   ],
   "experience": [
     {
+      "role": "Graduate Researcher",
+      "organization": "Xinjiang University",
+      "dates": "September 2025 – Present",
+      "detail": "Research on visual and time-series anomaly detection, adaptation of pretrained models and reproducible evaluation. Developed PyTorch benchmarking pipelines and evaluated image- and pixel-level anomaly detection using AUROC, AP and AUPRO."
+    },
+    {
       "role": "NLP Engineer Fellow",
       "organization": "Bytewise Limited",
-      "dates": "June – August 2024"
+      "dates": "June – August 2024",
+      "detail": "Fine-tuned BERT models for sentiment analysis and text classification; developed preprocessing, training and evaluation workflows using Hugging Face Transformers and TensorFlow."
     }
   ],
   "research": [
@@ -164,5 +171,23 @@
       "description": "I collaborate with Ping Hu at Xinjiang University on audiovisual and textual representations, multimodal learning and statistical evaluation.",
       "url": "https://it.xju.edu.cn/info/1146/2524.htm"
     }
-  ]
+  ],
+  "skills": [
+    {
+      "label": "Programming",
+      "text": "Python, C/C++, SQL, Bash"
+    },
+    {
+      "label": "Machine learning and computer vision",
+      "text": "PyTorch, TensorFlow, scikit-learn, Hugging Face Transformers, OpenCV, CLIP and vision transformers"
+    },
+    {
+      "label": "Scientific computing and research software",
+      "text": "NumPy, pandas, Matplotlib, Git, Linux, Docker, Jupyter and LaTeX"
+    }
+  ],
+  "selected_project": {
+    "title": "ScriptScout",
+    "text": "Bachelor’s final-year project (May 2024 – June 2025). Multimodal video pre-production assistant integrating script classification, keyword extraction, image retrieval, subtitles and text-to-speech. Built with Next.js, Flask and MongoDB Atlas; project grade: 4.00/4.00."
+  }
 }
