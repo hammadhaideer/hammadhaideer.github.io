@@ -87,7 +87,7 @@
   "service": [
     {
       "role": "Peer Reviewer",
-      "organization": "IEEE International Conference on Acoustics, Speech, and Signal Processing (ICASSP 2027)",
+      "organization": "IEEE International Conference on Acoustics, Speech, and Signal Processing",
       "dates": "2026",
       "detail": "Peer review service for conference submissions."
     }
