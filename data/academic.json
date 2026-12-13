@@ -11,6 +11,8 @@
     "GitHub": "https://github.com/hammadhaideer",
     "ORCID": "https://orcid.org/0009-0006-5678-9954",
     "LinkedIn": "https://www.linkedin.com/in/hammad-ali-haider/",
+    "OpenReview": "https://openreview.net/profile?id=~Hammad_Ali_Haider2",
+    "Hugging Face": "https://huggingface.co/Hammadhaideerr",
     "Medium": "https://medium.com/@hammadhaideerr"
   },
   "education": [
@@ -64,7 +66,7 @@
     {
       "id": "adaptation",
       "title": "Reliable foundation-model adaptation",
-      "text": "Studying how pretrained representations adapt to changing data, including test-time adaptation and careful evaluation under distribution shift.",
+      "text": "Studying parameter-efficient fine-tuning and test-time adaptation of pretrained representations, with attention to robustness and evaluation under distribution shift.",
       "projects": []
     },
     {
@@ -75,14 +77,21 @@
     },
     {
       "id": "retrieval",
-      "title": "Low-resource multilingual retrieval",
-      "text": "Research interests in information retrieval for Roman Urdu and Punjabi cross-script settings, with attention to language coverage and evidence quality.",
+      "title": "Low-resource multilingual NLP",
+      "text": "Work in low-resource multilingual NLP, including Punjabi cross-script retrieval and grammatical error correction across Gurmukhi and Shahmukhi. I focus on language coverage, preserving valid script-specific variation, and evaluating data quality with independent review.",
       "projects": []
     }
   ],
   "developing": "I am developing interests in autonomous aerial robotics, reliable onboard perception, sensor and flight telemetry anomaly detection, embedded AI, robot learning and simulation-to-real adaptation. I am seeking opportunities to learn practical UAV engineering, flight control, robotics programming, electronics and physical experimentation.",
   "publications": [],
-  "service": [],
+  "service": [
+    {
+      "role": "Peer Reviewer",
+      "organization": "IEEE International Conference on Acoustics, Speech, and Signal Processing",
+      "dates": "2026",
+      "detail": "Peer review service for conference submissions."
+    }
+  ],
   "news": [],
   "writing": [
     {
