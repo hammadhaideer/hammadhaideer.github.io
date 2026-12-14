@@ -93,14 +93,7 @@
     }
   ],
   "news": [],
-  "writing": [
-    {
-      "title": "Flan T5: A New Era in Instruction Tuning",
-      "date": "22 August 2024",
-      "url": "https://medium.com/@hammadhaideerr/flan-t5-a-new-era-in-instruction-tuning-8e68f5d72b8e",
-      "text": "An introductory article on instruction tuning and Flan-T5."
-    }
-  ],
+  "writing": [],
   "cv": {
     "approved": false,
     "path": null
