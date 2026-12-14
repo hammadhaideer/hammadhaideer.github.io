@@ -1,4 +1,14 @@
 (() => {
+  document.querySelectorAll('img[data-fallback]').forEach(img => {
+    const useFallback = () => {
+      const fallback = img.dataset.fallback;
+      if (!fallback) return;
+      delete img.dataset.fallback;
+      img.src = fallback;
+    };
+    img.addEventListener('error', useFallback, {once:true});
+    if (img.complete && !img.naturalWidth) useFallback();
+  });
   const toggle = document.querySelector('.menu-toggle');
   const nav = document.querySelector('#primary-nav');
   const mobile = window.matchMedia('(max-width:760px)');
